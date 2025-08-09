@@ -1,0 +1,83 @@
+inicio
+
+Bem-vindo(a) à wiki do Flap Goth!
+
+Aqui você encontra tudo sobre o jogo, dicas, curiosidades e mais. 
+
+
+
+curiosidades:
+
+esse jogo não foi codificado por mim nem por uma pessoa!!!!! esse jogo foi oficialmente codificado com o ChatGPT. apesar disso, foi muito tempo gasto por muitas tentativas para não ficar bugado (e o jogo também não é proficional nem original).
+
+(ainda vamos trazer mais curiosidades futuramente! fique atento[a]!!!!!)
+
+dicas:
+
+Domine o timing dos toques: Cada clique precisa ser preciso: se tocar rápido demais, o personagem sobe demais e bate; se demorar, cai no obstáculo.
+
+
+Use os cantos da tela como referência: Isso ajuda a prever a altura ideal para passar pelos obstáculos.
+
+
+Comece devagar: Não tente bater recorde no início, pratique com calma para entender a física do jogo.
+
+
+As fases escondem padrões: Observe os obstáculos, pois muitos seguem uma lógica que pode ser memorizada.
+
+
+Modo escuro pode ajudar: Se o visual for gótico ou escuro, talvez jogar com menos luz ao redor ajude a focar nos elementos visuais.
+
+
+jogue sem se estressar 😅
+
+
+curiosidades:
+
+
+Como foi feito com o ChatGPT: Por ser um projeto não profissional, pode ter bugs ou comportamentos inesperados
+
+
+Experimente em diferentes navegadores: Às vezes o desempenho pode mudar, vale testar onde roda melhor.
+
+
+Treine em sessões curtas: Jogo rápido e viciante combina com sessões breves — evita frustração e melhora o desempenho com tempo.
+
+
+Desafie amigos e compare pontuações: A competição saudável ajuda a manter o interesse e descobrir novas táticas!
+
+
+bugs e como lidar:
+
+
+Lag no toque? Pode acontecer em dispositivos mais lentos — fechar outras abas e apps pode melhorar o desempenho.
+
+
+Obstáculo “injusto”? Como o jogo foi feito via IA, pode ter comportamentos inesperados. Incentive os jogadores a reportar bugs na wiki ou aceitar o caos como parte do charme.
+
+
+easter eggs e mistérios:
+
+
+Já tentou bater nos cantos da tela? Talvez algo especial aconteça… ou não 👀
+Códigos ocultos: Mencione se há algum atalho ou comando secreto — ou crie um só de zoeira e coloque como lenda da comunidade.
+
+🤘 Estilo & identidade do jogo
+Estética gótica com propósito: Por que o estilo sombrio combina com a ideia de desafio e perseverança?
+Personagens alternativos: Existe skin secreta? Avatar diferente? Mesmo que ainda não tenha, vale sugerir na wiki como possibilidade futura.
+
+🗣️ Frases engraçadas ou motivacionais
+“Se Flappy Bird é o inferno, Flap Goth é o limbo com estilo.”
+“Cair faz parte… mas cair com pose é arte.”
+“Você não perdeu… você dançou com a gravidade.”
+
+1. 
+(atenção! se encontrar problemas com o jogo ou com a wiki nos avise imediatamente!!!!!)
+
+
+
+
+
+
+
+
